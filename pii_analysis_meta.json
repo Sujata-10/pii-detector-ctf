@@ -1,0 +1,11 @@
+{
+    "author": "candidate_full_name",
+    "f1_score_target": 0.95,
+    "pii_types_detected": [
+        "phone",
+        "aadhar",
+        "passport",
+        "email"
+    ],
+    "deployment_strategy": "sidecar container"
+}
